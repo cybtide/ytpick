@@ -1,5 +1,3 @@
-"""Kleine Hilfsfunktionen ohne GUI: Formatierung, Zeit, Protokoll, Statistik."""
-
 import json
 import os
 import re

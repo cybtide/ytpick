@@ -450,6 +450,19 @@ class GuiSmokeTests(unittest.TestCase):
         self.app.toggle_pin()
         self.assertNotIn(target, self.app.pinned)
 
+    def test_new_videos_of_watched_channel_are_shown(self):
+        video = self.items(1)[0]
+        self.app.watch["UC0"] = {"name": "Ch 0", "url": "https://www.youtube.com/channel/UC0",
+                                 "seen": [], "new": [video], "checked": None}
+        self.addCleanup(self.app.watch.pop, "UC0", None)
+        self.app.open_watch()
+        self.addCleanup(lambda: self.app.w_win.destroy())
+        self.app.show_watch_new()
+        self.app.update()
+        self.assertEqual(self.app.tree.get_children(), (video["id"],))
+        self.assertEqual(self.app.watch["UC0"]["new"], [])
+        self.assertIn(video["id"], self.app.watch["UC0"]["seen"])
+
     def test_pinned_survive_new_search(self):
         self.show(self.items())
         self.app.set_pin(["vid00000001"])

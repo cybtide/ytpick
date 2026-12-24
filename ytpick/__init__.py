@@ -1,5 +1,3 @@
-"""ytpick: YouTube durchsuchen, Videos auswählen und in bester Qualität laden."""
-
 __version__ = "0.6.0"
 
 

@@ -1,5 +1,3 @@
-"""Warteschlange, Formatdialog und Download-Ausführung."""
-
 import time
 import tkinter as tk
 from datetime import datetime

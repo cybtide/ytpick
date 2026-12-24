@@ -1,5 +1,3 @@
-"""Alles rund um yt-dlp: Suche, Download-Optionen, Prüfung heruntergeladener Dateien."""
-
 import re
 import subprocess
 import sys

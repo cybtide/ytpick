@@ -1,5 +1,3 @@
-"""Optionale Abhängigkeiten (yt-dlp, Pillow) und PATH-Auffrischung unter Windows."""
-
 import os
 import sys
 
@@ -18,6 +16,7 @@ try:
     from PIL import Image, ImageOps, ImageTk
     HAVE_PIL = True
 except Exception:
+    Image = ImageOps = ImageTk = None
     HAVE_PIL = False
 
 

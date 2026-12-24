@@ -1,5 +1,3 @@
-"""Ausgeblendete Videos und blockierte Kanäle."""
-
 import tkinter as tk
 from tkinter import ttk
 

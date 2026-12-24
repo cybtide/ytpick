@@ -1,5 +1,3 @@
-"""Fenster-Symbol, Vorschaubilder, Farbschema und Hilfedialoge."""
-
 import shutil
 import sys
 import threading

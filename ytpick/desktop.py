@@ -1,5 +1,3 @@
-"""Zwischenablage, Hinweise, Update-Leiste, Signalton und Herunterfahren."""
-
 import subprocess
 import sys
 import threading

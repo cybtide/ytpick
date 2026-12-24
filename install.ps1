@@ -84,6 +84,8 @@ try {
     Step "Programm kopieren und Verknuepfungen anlegen"
     New-Item -ItemType Directory -Force -Path $target | Out-Null
     Copy-Item (Join-Path $here $script) (Join-Path $target $script) -Force
+    $oldScript = Join-Path $target "ytpick.py"
+    if (Test-Path $oldScript) { Copy-Item (Join-Path $here $script) $oldScript -Force }
     $pkgTarget = Join-Path $target $pkg
     if (Test-Path $pkgTarget) { Remove-Item $pkgTarget -Recurse -Force }
     Copy-Item (Join-Path $here $pkg) $target -Recurse -Force
