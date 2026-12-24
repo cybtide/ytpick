@@ -1,5 +1,3 @@
-"""Sprache, Übersetzungen und Hilfetexte."""
-
 import locale
 import os
 

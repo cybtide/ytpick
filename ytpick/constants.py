@@ -1,5 +1,3 @@
-"""Dateipfade, Grenzwerte, Spalten und Farbschemata."""
-
 import re
 import sys
 from pathlib import Path
@@ -67,9 +65,6 @@ COLUMN_LABELS = {
 LOCKED_COLUMNS = {"titel"}
 DEFAULT_VISIBLE = ["pin", "titel", "kanal", "datum", "dauer"]
 
-# Dunkles Schema "Kommandozentrale": ruhige, leicht bläuliche Flächen, ein Akzent.
-# "bg" ist die Fläche der Tabelle und des Fensters, "bar" die der Leisten,
-# Rahmen sind unsichtbar (gleiche Farbe wie die Fläche).
 DARK = {"bg": "#14161c", "bar": "#181b22", "panel": "#222733", "field": "#1d212b",
         "header": "#181b22", "fg": "#e6e9f0", "muted": "#9aa2b4", "sel": "#252c40",
         "selfg": "#e6e9f0", "hover": "#2a3040", "accent": "#7aa2ff", "border": "#181b22",

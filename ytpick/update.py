@@ -1,5 +1,3 @@
-"""Prüfung auf neuere Releases über die GitHub-API."""
-
 import json
 import re
 import ssl

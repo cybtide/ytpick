@@ -1,5 +1,3 @@
-"""Beobachtete Kanäle."""
-
 import threading
 import time
 import tkinter as tk
@@ -179,3 +177,4 @@ class WatchMixin:
         self.token += 1
         self.date_abort = False
         self.date_total = self.date_done = self.date_fail = 0
+        self._show(items, self.token, _("Neue Videos beobachteter Kanäle"))

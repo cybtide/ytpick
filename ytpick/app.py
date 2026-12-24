@@ -1,5 +1,3 @@
-"""Hauptfenster: setzt die Teile zusammen und startet das Programm."""
-
 import argparse
 import json
 import os

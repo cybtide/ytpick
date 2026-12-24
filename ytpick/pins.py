@@ -1,5 +1,3 @@
-"""Merklisten und angeheftete Videos."""
-
 from tkinter import simpledialog
 
 from .constants import DEFAULT_PIN_LIST

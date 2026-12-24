@@ -1,5 +1,3 @@
-"""Suche, Nachladen und Veröffentlichungsdaten."""
-
 import threading
 import time
 from datetime import datetime

@@ -1,5 +1,3 @@
-"""Trefferliste: Filter, Sortierung, Tastatur, Darstellung, Kontextmenü."""
-
 import threading
 import tkinter as tk
 from datetime import datetime, timedelta
