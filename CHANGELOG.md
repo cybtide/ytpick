@@ -3,7 +3,7 @@
 Alle nennenswerten Änderungen werden in dieser Datei festgehalten.
 Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die Versionierung folgt [Semantic Versioning](https://semver.org/lang/de/).
 
-## [Unveröffentlicht]
+## [0.6.0] - 2026-12-24
 
 ### Geändert
 
